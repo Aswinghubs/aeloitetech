@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "591694798424",
+    "project_id": "aeloiteproject1",
+    "storage_bucket": "aeloiteproject1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:591694798424:android:d0d26b0ff10b892707f42d",
+        "android_client_info": {
+          "package_name": "com.example.aeloiteprojecttest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbTS4USrZtjVq6tjNwTb_WZOFUJjlFF2U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
